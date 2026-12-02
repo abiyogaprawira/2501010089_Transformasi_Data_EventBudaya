@@ -1,6 +1,9 @@
 [README (2).md](https://github.com/user-attachments/files/35744475/README.2.md)
 # Pertemuan 9 — Transformasi Data: Dataset Event Budaya Bali
 
+Nama   : I Made Bagus Abiyoga Prawira
+Nim    : 2501010089
+
 Praktikum **BIFP-243 Akuisisi dan Manajemen Data** · Program Studi Informatika INSTIKI
 Sub-CPMK: SubCPMK-243-06-17-03 — mentransformasi data (normalisasi kategori, parsing tanggal, text normalization, derived feature).
 
