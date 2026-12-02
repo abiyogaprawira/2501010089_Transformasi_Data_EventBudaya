@@ -1,0 +1,51 @@
+{
+  "dibuat": "2026-12-02T12:55:34",
+  "sumber": "data/interim/event_budaya_bersih.csv",
+  "jumlah_baris": 150,
+  "jumlah_kolom_awal": 10,
+  "jumlah_kolom_akhir": 38,
+  "kolom_baru": [
+    "jenis_tiket_raw",
+    "asal_pengunjung_raw",
+    "tanggal_event_raw",
+    "tahun",
+    "bulan",
+    "kuartal",
+    "hari",
+    "minggu_ke",
+    "akhir_pekan",
+    "high_season",
+    "hari_libur",
+    "emotikon_sedih",
+    "komentar_bersih",
+    "komentar_token",
+    "jumlah_kata",
+    "skor_sentimen",
+    "sentimen",
+    "total_pendapatan",
+    "pendapatan_per_menit",
+    "durasi_jam",
+    "segmen_durasi",
+    "kelompok_pembelian",
+    "tiket_ma7",
+    "delta_tiket",
+    "selisih_hari_sebelumnya",
+    "pendapatan_kumulatif",
+    "pendapatan_minmax",
+    "pendapatan_z"
+  ],
+  "langkah": [
+    "normalisasi jenis_tiket & asal_pengunjung (mapping_kategori.json)",
+    "parsing tanggal dua format (ISO dan dd/mm/yyyy) + komponen waktu",
+    "normalisasi teks komentar + label sentimen berbasis kamus",
+    "fitur turunan",
+    "reshape wide/long",
+    "scaling min-max & z-score (scaler_params.json)",
+    "pengecekan k-anonymity"
+  ],
+  "asumsi": [
+    "tanggal bergaris miring dibaca dd/mm/yyyy (terbukti dari tanggal dengan hari > 12)",
+    "hari libur hanya memuat tanggal nasional yang tetap; Nyepi/Galungan belum dimasukkan",
+    "kamus sentimen sederhana, hanya ilustrasi"
+  ]
+}
